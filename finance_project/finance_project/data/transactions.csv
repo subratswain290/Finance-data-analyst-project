@@ -1,0 +1,301 @@
+Date,Amount,Type,Merchant,Category,Payment_Mode
+2025-11-18,2193.64,Debit,Local Market,Food,Cash
+2025-07-19,4749.52,Debit,Zomato,Travel,UPI
+2025-08-15,2950.47,Debit,Flipkart,Entertainment,UPI
+2025-02-27,2494.62,Debit,Flipkart,Travel,UPI
+2025-07-25,4461.59,Debit,Local Market,Shopping,Card
+2025-04-03,4712.14,Debit,Local Market,Entertainment,UPI
+2025-06-23,4699.07,Debit,Netflix,Food,UPI
+2025-04-03,3031.31,Debit,Netflix,Entertainment,UPI
+2025-10-29,1751.52,Debit,Uber,Shopping,Cash
+2025-11-25,3106.95,Debit,Salary Bank,Bills,Card
+2025-03-27,2011.61,Debit,Salary Bank,Shopping,Cash
+2025-05-11,1918.02,Debit,Salary Bank,Food,Card
+2025-03-13,523.6,Credit,Netflix,Salary,Cash
+2025-04-17,679.72,Debit,Local Market,Bills,UPI
+2025-05-25,2583.57,Credit,Amazon,Salary,UPI
+2025-02-07,4181.35,Debit,Salary Bank,Travel,Cash
+2025-01-27,4998.56,Debit,Flipkart,Food,Card
+2025-04-25,1524.19,Credit,Netflix,Salary,Cash
+2025-05-02,2978.76,Debit,Salary Bank,Bills,Card
+2025-09-08,1669.75,Debit,Uber,Travel,Card
+2025-02-26,3230.08,Debit,Netflix,Bills,UPI
+2025-06-27,4442.97,Debit,Netflix,Food,UPI
+2025-02-04,4974.36,Debit,Netflix,Shopping,Card
+2025-02-19,2273.07,Debit,Amazon,Bills,Card
+2025-09-30,3915.96,Debit,Uber,Travel,UPI
+2025-01-27,2214.61,Debit,Local Market,Entertainment,Card
+2025-08-10,3188.06,Debit,Uber,Entertainment,Card
+2025-09-23,1076.42,Debit,Uber,Food,Card
+2025-01-12,3242.5,Debit,Flipkart,Travel,Cash
+2025-11-13,355.49,Debit,Amazon,Shopping,Cash
+2025-03-12,1963.9,Debit,Amazon,Entertainment,Cash
+2025-08-05,3152.97,Debit,Flipkart,Entertainment,Card
+2025-10-15,3774.81,Debit,Flipkart,Bills,Cash
+2025-08-16,1832.88,Debit,Salary Bank,Travel,Cash
+2025-02-08,4698.78,Debit,Uber,Entertainment,UPI
+2025-08-25,4152.64,Debit,Amazon,Shopping,Card
+2025-11-03,4950.52,Credit,Uber,Salary,Cash
+2025-03-05,1521.99,Debit,Uber,Entertainment,UPI
+2025-08-11,3259.67,Debit,Local Market,Shopping,UPI
+2025-03-02,4509.2,Debit,Amazon,Shopping,UPI
+2025-10-01,3945.94,Credit,Uber,Salary,Cash
+2025-11-25,806.95,Debit,Local Market,Travel,Card
+2025-09-13,2422.53,Credit,Flipkart,Salary,Cash
+2025-10-25,2259.56,Credit,Uber,Salary,Card
+2025-10-29,2461.72,Debit,Zomato,Travel,Cash
+2025-01-28,1488.1,Debit,Zomato,Travel,Cash
+2025-07-03,3371.2,Debit,Flipkart,Bills,Card
+2025-04-08,4115.78,Debit,Uber,Shopping,Cash
+2025-05-17,3051.8,Debit,Netflix,Food,UPI
+2025-09-16,2970.78,Credit,Flipkart,Salary,Card
+2025-07-04,3524.28,Debit,Netflix,Shopping,Card
+2025-06-18,1692.67,Debit,Zomato,Shopping,Card
+2025-02-10,4615.82,Debit,Salary Bank,Travel,Cash
+2025-02-12,591.5,Debit,Zomato,Food,UPI
+2025-11-12,3743.25,Debit,Netflix,Entertainment,Card
+2025-01-31,2404.51,Credit,Netflix,Salary,UPI
+2025-08-31,3456.43,Debit,Flipkart,Entertainment,Cash
+2025-06-28,201.15,Debit,Netflix,Entertainment,Cash
+2025-04-27,629.56,Debit,Local Market,Bills,Cash
+2025-01-09,3022.9,Credit,Zomato,Salary,Card
+2025-06-28,3292.73,Debit,Flipkart,Bills,UPI
+2025-08-02,760.4,Debit,Local Market,Food,UPI
+2025-08-10,1847.08,Debit,Flipkart,Travel,UPI
+2025-09-13,1759.75,Debit,Local Market,Entertainment,Card
+2025-03-15,1915.82,Debit,Local Market,Food,Card
+2025-08-09,4052.28,Debit,Flipkart,Entertainment,Cash
+2025-11-10,897.28,Debit,Netflix,Travel,Cash
+2025-10-10,4507.73,Credit,Netflix,Salary,UPI
+2025-01-12,573.2,Debit,Uber,Shopping,Cash
+2025-10-06,1058.69,Debit,Local Market,Travel,Cash
+2025-03-26,564.8,Credit,Netflix,Salary,Card
+2025-01-01,494.04,Credit,Salary Bank,Salary,Cash
+2025-04-03,2282.21,Credit,Amazon,Salary,Card
+2025-09-15,659.15,Credit,Netflix,Salary,UPI
+2025-01-29,3416.73,Credit,Flipkart,Salary,Cash
+2025-07-25,838.87,Debit,Salary Bank,Entertainment,Card
+2025-08-20,1229.38,Debit,Uber,Bills,Cash
+2025-03-07,3846.37,Debit,Local Market,Travel,Card
+2025-04-02,1302.59,Credit,Uber,Salary,Card
+2025-11-20,3787.66,Debit,Salary Bank,Bills,UPI
+2025-05-15,4129.95,Debit,Flipkart,Food,Card
+2025-03-05,4349.49,Debit,Salary Bank,Entertainment,Cash
+2025-02-13,2661.49,Debit,Amazon,Food,UPI
+2025-02-22,2712.43,Debit,Uber,Food,Cash
+2025-07-25,2330.11,Debit,Local Market,Travel,UPI
+2025-02-19,3146.4,Debit,Amazon,Shopping,Card
+2025-08-18,2540.93,Debit,Flipkart,Shopping,Card
+2025-08-21,4914.8,Debit,Local Market,Food,Cash
+2025-07-04,1782.41,Debit,Uber,Entertainment,Cash
+2025-03-13,1946.83,Debit,Amazon,Entertainment,UPI
+2025-06-20,3473.31,Debit,Local Market,Food,Card
+2025-02-08,3988.01,Debit,Zomato,Shopping,Card
+2025-10-09,2893.08,Debit,Salary Bank,Entertainment,Cash
+2025-07-29,2553.43,Debit,Zomato,Bills,Card
+2025-09-12,3557.34,Debit,Amazon,Food,Card
+2025-04-12,4215.94,Debit,Uber,Food,Card
+2025-09-15,3064.87,Debit,Salary Bank,Entertainment,Card
+2025-05-01,1438.18,Credit,Netflix,Salary,Card
+2025-04-09,4458.91,Debit,Local Market,Shopping,Cash
+2025-05-24,3552.47,Debit,Netflix,Food,Cash
+2025-02-16,3907.62,Debit,Flipkart,Entertainment,Cash
+2025-09-02,2909.42,Debit,Flipkart,Entertainment,Card
+2025-02-20,400.25,Credit,Local Market,Salary,Card
+2025-06-27,4929.24,Debit,Netflix,Bills,UPI
+2025-11-18,1283.59,Debit,Local Market,Travel,Cash
+2025-09-18,3849.85,Credit,Uber,Salary,UPI
+2025-04-20,224.78,Debit,Local Market,Bills,Card
+2025-07-23,3997.17,Debit,Uber,Entertainment,UPI
+2025-01-04,1087.43,Debit,Uber,Travel,Card
+2025-02-05,2752.06,Debit,Salary Bank,Entertainment,Cash
+2025-05-13,2015.29,Debit,Amazon,Bills,Cash
+2025-09-02,1622.08,Debit,Zomato,Shopping,UPI
+2025-11-02,4584.83,Debit,Zomato,Entertainment,Card
+2025-01-03,4864.62,Debit,Zomato,Shopping,Card
+2025-09-05,3894.21,Debit,Netflix,Entertainment,UPI
+2025-11-24,2862.04,Debit,Zomato,Food,Card
+2025-01-26,654.77,Debit,Uber,Food,Card
+2025-01-06,1768.29,Debit,Netflix,Travel,Cash
+2025-08-09,3612.93,Debit,Uber,Food,UPI
+2025-10-02,1183.76,Debit,Amazon,Shopping,Card
+2025-07-31,4107.36,Debit,Salary Bank,Travel,Cash
+2025-07-13,2148.84,Credit,Amazon,Salary,Card
+2025-07-10,972.68,Debit,Netflix,Travel,Card
+2025-06-01,4433.02,Debit,Salary Bank,Travel,UPI
+2025-03-27,883.31,Debit,Amazon,Entertainment,Card
+2025-04-28,1587.24,Credit,Salary Bank,Salary,Card
+2025-04-13,653.97,Debit,Netflix,Shopping,UPI
+2025-02-09,2577.81,Credit,Salary Bank,Salary,Cash
+2025-08-10,4256.87,Debit,Uber,Shopping,Card
+2025-09-12,2649.61,Credit,Netflix,Salary,Card
+2025-04-30,203.47,Debit,Flipkart,Shopping,Card
+2025-07-21,96.38,Debit,Local Market,Shopping,UPI
+2025-11-04,4928.53,Credit,Uber,Salary,UPI
+2025-02-16,822.39,Debit,Amazon,Food,Card
+2025-02-13,932.08,Credit,Salary Bank,Salary,UPI
+2025-03-09,1395.96,Debit,Salary Bank,Food,Card
+2025-02-04,3656.85,Debit,Salary Bank,Entertainment,Card
+2025-11-23,3802.22,Debit,Zomato,Travel,UPI
+2025-08-20,331.58,Debit,Local Market,Food,Card
+2025-11-21,1369.25,Debit,Salary Bank,Entertainment,Card
+2025-08-11,4090.49,Debit,Flipkart,Food,Card
+2025-07-02,2064.22,Credit,Salary Bank,Salary,Cash
+2025-11-26,2401.57,Debit,Amazon,Entertainment,UPI
+2025-02-09,1065.94,Debit,Netflix,Travel,Cash
+2025-04-15,1427.48,Credit,Flipkart,Salary,UPI
+2025-01-13,2404.04,Debit,Netflix,Travel,Cash
+2025-08-04,2181.15,Debit,Salary Bank,Bills,Card
+2025-09-26,4834.52,Debit,Local Market,Bills,Card
+2025-01-06,1039.76,Debit,Netflix,Travel,Cash
+2025-07-14,2293.01,Debit,Amazon,Shopping,Cash
+2025-09-20,2576.36,Debit,Salary Bank,Shopping,UPI
+2025-07-31,2784.88,Debit,Zomato,Food,Card
+2025-03-11,1141.1,Debit,Flipkart,Food,Card
+2025-05-26,2346.39,Debit,Zomato,Entertainment,Cash
+2025-04-03,870.6,Debit,Netflix,Shopping,Cash
+2025-07-01,362.31,Credit,Local Market,Salary,Card
+2025-04-11,4129.22,Debit,Zomato,Travel,Card
+2025-06-22,3798.47,Credit,Flipkart,Salary,Card
+2025-03-06,1155.76,Debit,Salary Bank,Bills,Card
+2025-04-28,1525.67,Debit,Flipkart,Food,UPI
+2025-04-11,3606.44,Credit,Uber,Salary,Card
+2025-01-06,1281.58,Credit,Salary Bank,Salary,Cash
+2025-11-03,2774.2,Debit,Amazon,Bills,UPI
+2025-09-01,724.69,Debit,Salary Bank,Food,UPI
+2025-05-25,360.29,Debit,Uber,Bills,UPI
+2025-10-09,3124.99,Debit,Netflix,Shopping,Cash
+2025-04-13,3725.48,Debit,Amazon,Food,Cash
+2025-05-23,4289.61,Debit,Amazon,Entertainment,Card
+2025-07-31,2512.54,Debit,Netflix,Food,Card
+2025-09-14,4169.87,Debit,Uber,Entertainment,Cash
+2025-06-22,895.74,Debit,Salary Bank,Entertainment,Cash
+2025-02-14,2298.46,Debit,Salary Bank,Bills,UPI
+2025-07-01,56.91,Debit,Flipkart,Bills,Cash
+2025-11-26,1248.32,Credit,Uber,Salary,UPI
+2025-05-19,3384.71,Debit,Local Market,Bills,Cash
+2025-10-17,686.65,Debit,Netflix,Food,Cash
+2025-07-25,2102.33,Debit,Uber,Entertainment,Cash
+2025-06-07,3884.73,Debit,Salary Bank,Food,Cash
+2025-08-28,4575.84,Debit,Netflix,Travel,UPI
+2025-05-05,2523.53,Debit,Amazon,Food,Cash
+2025-06-02,3191.69,Credit,Flipkart,Salary,Cash
+2025-10-27,158.27,Debit,Uber,Food,Card
+2025-07-23,4239.16,Credit,Amazon,Salary,Cash
+2025-01-19,3895.98,Debit,Salary Bank,Bills,UPI
+2025-07-01,2265.83,Debit,Uber,Food,Cash
+2025-08-16,3279.86,Debit,Netflix,Shopping,UPI
+2025-02-01,617.46,Debit,Amazon,Food,Card
+2025-05-10,289.85,Debit,Netflix,Food,Card
+2025-04-07,777.17,Debit,Zomato,Travel,Card
+2025-06-13,2135.71,Debit,Salary Bank,Shopping,UPI
+2025-05-07,2732.29,Debit,Salary Bank,Shopping,UPI
+2025-03-13,54.65,Debit,Flipkart,Bills,Cash
+2025-10-16,3610.99,Debit,Amazon,Shopping,Cash
+2025-08-03,1868.36,Debit,Uber,Entertainment,Card
+2025-10-10,3116.95,Debit,Netflix,Shopping,Card
+2025-05-25,3461.27,Debit,Netflix,Shopping,Cash
+2025-03-23,1735.14,Debit,Zomato,Entertainment,Cash
+2025-06-15,3757.59,Debit,Salary Bank,Entertainment,UPI
+2025-04-03,2086.52,Debit,Uber,Shopping,Card
+2025-07-02,1399.84,Debit,Amazon,Food,Card
+2025-06-04,1316.22,Debit,Amazon,Entertainment,UPI
+2025-01-07,1059.28,Credit,Local Market,Salary,Card
+2025-07-08,988.6,Debit,Local Market,Bills,Card
+2025-02-22,4311.73,Debit,Flipkart,Food,Card
+2025-11-04,2039.09,Debit,Amazon,Shopping,Card
+2025-01-03,700.7,Debit,Uber,Bills,Card
+2025-03-25,3228.76,Debit,Salary Bank,Travel,Card
+2025-09-01,4841.15,Debit,Netflix,Food,Cash
+2025-08-25,4492.52,Debit,Flipkart,Travel,Cash
+2025-09-14,2509.36,Debit,Netflix,Travel,Cash
+2025-01-16,3905.78,Debit,Netflix,Travel,UPI
+2025-10-21,1867.48,Debit,Uber,Food,Card
+2025-11-06,709.83,Debit,Zomato,Food,Card
+2025-11-10,3442.3,Debit,Salary Bank,Travel,Cash
+2025-02-15,3167.49,Debit,Amazon,Food,Card
+2025-08-04,2921.7,Debit,Uber,Entertainment,UPI
+2025-01-26,3430.03,Debit,Netflix,Travel,Cash
+2025-02-19,3949.77,Debit,Local Market,Food,UPI
+2025-04-01,4766.03,Debit,Netflix,Entertainment,UPI
+2025-06-02,1899.43,Debit,Salary Bank,Travel,Cash
+2025-02-25,1687.7,Debit,Zomato,Shopping,Card
+2025-07-26,3768.83,Debit,Amazon,Food,Cash
+2025-11-23,1325.32,Credit,Uber,Salary,Cash
+2025-09-30,1631.23,Debit,Amazon,Entertainment,Card
+2025-01-11,3303.82,Debit,Amazon,Entertainment,UPI
+2025-07-15,2175.87,Debit,Uber,Shopping,UPI
+2025-05-09,520.18,Debit,Amazon,Bills,Cash
+2025-11-17,4548.98,Debit,Local Market,Shopping,UPI
+2025-09-28,3881.51,Debit,Salary Bank,Bills,Card
+2025-04-01,951.81,Debit,Zomato,Bills,UPI
+2025-10-12,4187.72,Debit,Local Market,Food,UPI
+2025-06-03,4098.88,Debit,Amazon,Shopping,UPI
+2025-09-30,3906.0,Debit,Amazon,Bills,UPI
+2025-09-25,2850.86,Debit,Netflix,Entertainment,Cash
+2025-03-31,2813.88,Debit,Netflix,Bills,Cash
+2025-07-20,1373.57,Debit,Zomato,Entertainment,Cash
+2025-11-16,1660.26,Debit,Flipkart,Bills,Cash
+2025-10-24,3605.1,Debit,Salary Bank,Shopping,UPI
+2025-01-13,1711.19,Debit,Amazon,Travel,Cash
+2025-10-14,730.55,Credit,Uber,Salary,UPI
+2025-09-13,4085.09,Debit,Uber,Shopping,Cash
+2025-02-04,2476.94,Debit,Zomato,Bills,UPI
+2025-09-04,4427.89,Debit,Salary Bank,Travel,UPI
+2025-05-13,542.75,Credit,Uber,Salary,Card
+2025-09-23,1402.21,Debit,Zomato,Food,UPI
+2025-05-21,743.99,Debit,Amazon,Entertainment,Card
+2025-09-01,4693.44,Debit,Netflix,Shopping,Card
+2025-11-04,4731.74,Debit,Amazon,Travel,Card
+2025-06-22,2480.09,Debit,Flipkart,Travel,Card
+2025-10-15,3738.09,Debit,Amazon,Shopping,Card
+2025-07-06,967.08,Debit,Salary Bank,Food,Cash
+2025-05-06,4131.96,Debit,Local Market,Shopping,UPI
+2025-10-15,564.79,Debit,Netflix,Shopping,Cash
+2025-03-26,1501.69,Debit,Salary Bank,Bills,UPI
+2025-01-07,3966.59,Debit,Amazon,Travel,Cash
+2025-01-19,1294.37,Debit,Flipkart,Shopping,Cash
+2025-09-09,3084.91,Debit,Flipkart,Entertainment,UPI
+2025-06-12,4445.03,Debit,Flipkart,Entertainment,UPI
+2025-07-20,4762.0,Debit,Zomato,Shopping,UPI
+2025-11-07,712.84,Credit,Amazon,Salary,Cash
+2025-10-19,1939.7,Debit,Netflix,Travel,UPI
+2025-04-23,3804.96,Debit,Local Market,Bills,Card
+2025-03-12,1624.47,Debit,Zomato,Food,Card
+2025-06-23,3591.12,Debit,Uber,Bills,UPI
+2025-07-16,3445.92,Credit,Flipkart,Salary,UPI
+2025-01-06,1002.36,Debit,Amazon,Travel,Cash
+2025-05-11,2552.37,Credit,Local Market,Salary,Cash
+2025-07-01,1852.97,Credit,Flipkart,Salary,UPI
+2025-01-27,1714.19,Debit,Flipkart,Bills,Card
+2025-05-04,3112.42,Debit,Uber,Entertainment,Cash
+2025-05-21,160.36,Debit,Netflix,Shopping,Card
+2025-02-25,1853.58,Debit,Salary Bank,Bills,Card
+2025-07-24,1503.65,Debit,Uber,Entertainment,Card
+2025-03-16,4846.47,Credit,Amazon,Salary,UPI
+2025-03-20,4507.53,Credit,Salary Bank,Salary,Card
+2025-08-07,1474.2,Debit,Local Market,Shopping,Cash
+2025-04-28,1098.37,Credit,Uber,Salary,UPI
+2025-08-07,3120.68,Debit,Uber,Travel,UPI
+2025-11-26,1486.27,Debit,Local Market,Shopping,Cash
+2025-06-21,3703.31,Debit,Uber,Entertainment,UPI
+2025-06-21,1319.23,Debit,Netflix,Entertainment,Card
+2025-05-13,3728.9,Debit,Salary Bank,Travel,Cash
+2025-05-17,4909.15,Debit,Flipkart,Bills,Card
+2025-04-10,116.91,Debit,Amazon,Food,UPI
+2025-11-02,719.56,Debit,Amazon,Shopping,Cash
+2025-02-04,4634.32,Debit,Local Market,Bills,Cash
+2025-10-02,1319.85,Debit,Uber,Food,Card
+2025-03-26,2048.33,Credit,Zomato,Salary,UPI
+2025-05-07,2740.66,Credit,Uber,Salary,Cash
+2025-02-26,4510.48,Debit,Netflix,Food,Cash
+2025-02-19,1900.04,Debit,Flipkart,Travel,Card
+2025-01-11,2243.58,Debit,Zomato,Entertainment,Cash
+2025-03-17,3130.2,Debit,Salary Bank,Bills,UPI
+2025-03-08,4576.32,Debit,Local Market,Travel,UPI
+2025-06-04,2751.39,Debit,Zomato,Food,Card
+2025-08-06,2442.49,Debit,Amazon,Bills,UPI
+2025-08-12,3329.97,Debit,Uber,Food,UPI
+2025-06-18,1450.93,Debit,Uber,Shopping,Cash
+2025-06-30,74.68,Debit,Netflix,Shopping,Card
+2025-01-06,113.72,Credit,Uber,Salary,UPI

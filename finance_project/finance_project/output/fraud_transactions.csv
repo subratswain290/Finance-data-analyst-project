@@ -1,0 +1,10 @@
+Date,Amount,Type,Merchant,Category,Payment_Mode,Month,fraud_score
+2025-01-27,4998.56,Debit,Flipkart,Food,Card,1,-1
+2025-02-04,4974.36,Debit,Netflix,Shopping,Card,2,-1
+2025-11-03,4950.52,Credit,Uber,Salary,Cash,11,-1
+2025-04-20,224.78,Debit,Local Market,Bills,Card,4,-1
+2025-07-21,96.38,Debit,Local Market,Shopping,UPI,7,-1
+2025-07-01,56.91,Debit,Flipkart,Bills,Cash,7,-1
+2025-05-10,289.85,Debit,Netflix,Food,Card,5,-1
+2025-03-13,54.65,Debit,Flipkart,Bills,Cash,3,-1
+2025-06-30,74.68,Debit,Netflix,Shopping,Card,6,-1
