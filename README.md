@@ -84,7 +84,8 @@ finance_project/
 
 | Monthly Spending                     | Category Spending                      |
 | ------------------------------------ | -------------------------------------- |
-| ![Monthly](output/monthly_spend.png) | ![Category](output/category_spend.png) |
+| ![Monthly]<img width="640" height="480" alt="monthly_spend" src="https://github.com/user-attachments/assets/31a7755c-b7b5-4033-b34c-1a8673902d1e" />
+ | ![Category](<img width="640" height="480" alt="category_spend" src="https://github.com/user-attachments/assets/2f4db934-1b27-4e8a-87e4-1846c2993419" />
 
 
 
