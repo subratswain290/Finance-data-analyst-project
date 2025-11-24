@@ -103,7 +103,7 @@ finance_project/
 
 ## License
 
-This project is open-source under the **MIT License**.
+**MIT License**.
 
 ---
 
